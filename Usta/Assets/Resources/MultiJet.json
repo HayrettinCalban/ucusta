@@ -1,0 +1,1876 @@
+{
+  "parts": [
+    {
+      "name": "MotorGovde",
+      "station": "ENG-01",
+      "parent": "",
+      "pos": {
+        "x": 0,
+        "y": 0.56,
+        "z": 0.06
+      },
+      "grey": 0.37,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "MotorUstKapak",
+      "station": "ENG-01",
+      "parent": "",
+      "pos": {
+        "x": 0,
+        "y": 0.86,
+        "z": 0.06
+      },
+      "grey": 0.43,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "EgrTaban",
+      "station": "ENG-02",
+      "parent": "",
+      "pos": {
+        "x": -0.18,
+        "y": 0.81,
+        "z": 0.456
+      },
+      "grey": 0.46,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "EgrConta",
+      "station": "ENG-02",
+      "parent": "",
+      "pos": {
+        "x": -0.18,
+        "y": 0.858,
+        "z": 0.456
+      },
+      "grey": 0.78,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "EgrValf",
+      "station": "ENG-02",
+      "parent": "",
+      "pos": {
+        "x": -0.18,
+        "y": 0.864,
+        "z": 0.456
+      },
+      "grey": 0.67,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "EgrKurum",
+      "station": "ENG-02",
+      "parent": "EgrValf",
+      "pos": {
+        "x": -0.18,
+        "y": 0.909,
+        "z": 0.365
+      },
+      "grey": 0.33,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "EgrCivata1",
+      "station": "ENG-02",
+      "parent": "",
+      "pos": {
+        "x": -0.266,
+        "y": 0.904,
+        "z": 0.456
+      },
+      "grey": 0.9,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "EgrCivata2",
+      "station": "ENG-02",
+      "parent": "",
+      "pos": {
+        "x": -0.09400000000000003,
+        "y": 0.904,
+        "z": 0.456
+      },
+      "grey": 0.9,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "EgrSoket",
+      "station": "ENG-02",
+      "parent": "",
+      "pos": {
+        "x": -0.128,
+        "y": 0.99,
+        "z": 0.456
+      },
+      "grey": 0.79,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "CommonRail",
+      "station": "ENG-03",
+      "parent": "",
+      "pos": {
+        "x": -0.06,
+        "y": 0.907,
+        "z": 0.063
+      },
+      "grey": 0.61,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "BakirPul1",
+      "station": "ENG-03",
+      "parent": "",
+      "pos": {
+        "x": -0.24,
+        "y": 0.862,
+        "z": 0.14
+      },
+      "grey": 0.8,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "Enjektor1",
+      "station": "ENG-03",
+      "parent": "",
+      "pos": {
+        "x": -0.24,
+        "y": 0.863,
+        "z": 0.14
+      },
+      "grey": 0.65,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "DonusKlips1",
+      "station": "ENG-03",
+      "parent": "",
+      "pos": {
+        "x": -0.24,
+        "y": 1.015,
+        "z": 0.14
+      },
+      "grey": 0.89,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "YakitRekor1",
+      "station": "ENG-03",
+      "parent": "",
+      "pos": {
+        "x": -0.275,
+        "y": 0.911,
+        "z": 0.064
+      },
+      "grey": 0.88,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "TestTup1",
+      "station": "ENG-03",
+      "parent": "",
+      "pos": {
+        "x": -0.194,
+        "y": 0.908,
+        "z": 0.169
+      },
+      "grey": 0.65,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "YakitSeviye1",
+      "station": "ENG-03",
+      "parent": "TestTup1",
+      "pos": {
+        "x": -0.194,
+        "y": 0.918,
+        "z": 0.169
+      },
+      "grey": 0.42,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "BakirPul2",
+      "station": "ENG-03",
+      "parent": "",
+      "pos": {
+        "x": -0.12,
+        "y": 0.862,
+        "z": 0.14
+      },
+      "grey": 0.8,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "Enjektor2",
+      "station": "ENG-03",
+      "parent": "",
+      "pos": {
+        "x": -0.12,
+        "y": 0.863,
+        "z": 0.14
+      },
+      "grey": 0.65,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "DonusKlips2",
+      "station": "ENG-03",
+      "parent": "",
+      "pos": {
+        "x": -0.12,
+        "y": 1.015,
+        "z": 0.14
+      },
+      "grey": 0.89,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "YakitRekor2",
+      "station": "ENG-03",
+      "parent": "",
+      "pos": {
+        "x": -0.155,
+        "y": 0.911,
+        "z": 0.064
+      },
+      "grey": 0.88,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "TestTup2",
+      "station": "ENG-03",
+      "parent": "",
+      "pos": {
+        "x": -0.074,
+        "y": 0.908,
+        "z": 0.169
+      },
+      "grey": 0.65,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "YakitSeviye2",
+      "station": "ENG-03",
+      "parent": "TestTup2",
+      "pos": {
+        "x": -0.074,
+        "y": 0.918,
+        "z": 0.169
+      },
+      "grey": 0.42,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "BakirPul3",
+      "station": "ENG-03",
+      "parent": "",
+      "pos": {
+        "x": 0.0,
+        "y": 0.862,
+        "z": 0.14
+      },
+      "grey": 0.8,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "Enjektor3",
+      "station": "ENG-03",
+      "parent": "",
+      "pos": {
+        "x": 0.0,
+        "y": 0.863,
+        "z": 0.14
+      },
+      "grey": 0.65,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "DonusKlips3",
+      "station": "ENG-03",
+      "parent": "",
+      "pos": {
+        "x": 0.0,
+        "y": 1.015,
+        "z": 0.14
+      },
+      "grey": 0.89,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "YakitRekor3",
+      "station": "ENG-03",
+      "parent": "",
+      "pos": {
+        "x": -0.035,
+        "y": 0.911,
+        "z": 0.064
+      },
+      "grey": 0.88,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "TestTup3",
+      "station": "ENG-03",
+      "parent": "",
+      "pos": {
+        "x": 0.046,
+        "y": 0.908,
+        "z": 0.169
+      },
+      "grey": 0.65,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "YakitSeviye3",
+      "station": "ENG-03",
+      "parent": "TestTup3",
+      "pos": {
+        "x": 0.046,
+        "y": 0.918,
+        "z": 0.169
+      },
+      "grey": 0.42,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "BakirPul4",
+      "station": "ENG-03",
+      "parent": "",
+      "pos": {
+        "x": 0.12,
+        "y": 0.862,
+        "z": 0.14
+      },
+      "grey": 0.8,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "Enjektor4",
+      "station": "ENG-03",
+      "parent": "",
+      "pos": {
+        "x": 0.12,
+        "y": 0.863,
+        "z": 0.14
+      },
+      "grey": 0.65,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "DonusKlips4",
+      "station": "ENG-03",
+      "parent": "",
+      "pos": {
+        "x": 0.12,
+        "y": 1.015,
+        "z": 0.14
+      },
+      "grey": 0.89,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "YakitRekor4",
+      "station": "ENG-03",
+      "parent": "",
+      "pos": {
+        "x": 0.08499999999999999,
+        "y": 0.911,
+        "z": 0.064
+      },
+      "grey": 0.88,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "TestTup4",
+      "station": "ENG-03",
+      "parent": "",
+      "pos": {
+        "x": 0.16599999999999998,
+        "y": 0.908,
+        "z": 0.169
+      },
+      "grey": 0.65,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "YakitSeviye4",
+      "station": "ENG-03",
+      "parent": "TestTup4",
+      "pos": {
+        "x": 0.16599999999999998,
+        "y": 0.918,
+        "z": 0.169
+      },
+      "grey": 0.42,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "BujiHat",
+      "station": "ENG-04",
+      "parent": "",
+      "pos": {
+        "x": -0.06,
+        "y": 0.907,
+        "z": -0.055
+      },
+      "grey": 0.4,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "KizdirmaBuji1",
+      "station": "ENG-04",
+      "parent": "",
+      "pos": {
+        "x": -0.24,
+        "y": 0.831,
+        "z": -0.066
+      },
+      "grey": 0.79,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "KizdirmaSapka1",
+      "station": "ENG-04",
+      "parent": "",
+      "pos": {
+        "x": -0.24,
+        "y": 0.926,
+        "z": -0.066
+      },
+      "grey": 0.55,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "KizdirmaBuji2",
+      "station": "ENG-04",
+      "parent": "",
+      "pos": {
+        "x": -0.12,
+        "y": 0.831,
+        "z": -0.066
+      },
+      "grey": 0.79,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "KizdirmaSapka2",
+      "station": "ENG-04",
+      "parent": "",
+      "pos": {
+        "x": -0.12,
+        "y": 0.926,
+        "z": -0.066
+      },
+      "grey": 0.55,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "KizdirmaBuji3",
+      "station": "ENG-04",
+      "parent": "",
+      "pos": {
+        "x": 0.0,
+        "y": 0.831,
+        "z": -0.066
+      },
+      "grey": 0.79,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "KizdirmaSapka3",
+      "station": "ENG-04",
+      "parent": "",
+      "pos": {
+        "x": 0.0,
+        "y": 0.926,
+        "z": -0.066
+      },
+      "grey": 0.55,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "KizdirmaBuji4",
+      "station": "ENG-04",
+      "parent": "",
+      "pos": {
+        "x": 0.12,
+        "y": 0.831,
+        "z": -0.066
+      },
+      "grey": 0.79,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "KizdirmaSapka4",
+      "station": "ENG-04",
+      "parent": "",
+      "pos": {
+        "x": 0.12,
+        "y": 0.926,
+        "z": -0.066
+      },
+      "grey": 0.55,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "YagBogaz",
+      "station": "ENG-05",
+      "parent": "",
+      "pos": {
+        "x": 0.275,
+        "y": 0.92,
+        "z": 0.126
+      },
+      "grey": 0.39,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "YagKapak",
+      "station": "ENG-05",
+      "parent": "",
+      "pos": {
+        "x": 0.275,
+        "y": 0.97,
+        "z": 0.126
+      },
+      "grey": 0.76,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "YagCubuk",
+      "station": "ENG-05",
+      "parent": "",
+      "pos": {
+        "x": 0.275,
+        "y": 0.98,
+        "z": -0.022
+      },
+      "grey": 0.92,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "YagFilm",
+      "station": "ENG-05",
+      "parent": "YagCubuk",
+      "pos": {
+        "x": 0.275,
+        "y": 0.76,
+        "z": -0.022
+      },
+      "grey": 0.34,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "FiltreGovde",
+      "station": "ENG-06",
+      "parent": "",
+      "pos": {
+        "x": 0.259,
+        "y": 0.76,
+        "z": -0.165
+      },
+      "grey": 0.46,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "FiltreKartus",
+      "station": "ENG-06",
+      "parent": "",
+      "pos": {
+        "x": 0.259,
+        "y": 0.844,
+        "z": -0.165
+      },
+      "grey": 0.68,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "FiltreOring",
+      "station": "ENG-06",
+      "parent": "",
+      "pos": {
+        "x": 0.259,
+        "y": 0.813,
+        "z": -0.165
+      },
+      "grey": 0.87,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "FiltreKapak",
+      "station": "ENG-06",
+      "parent": "",
+      "pos": {
+        "x": 0.259,
+        "y": 0.824,
+        "z": -0.165
+      },
+      "grey": 0.58,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "HavaKutuAlt",
+      "station": "ENG-07",
+      "parent": "",
+      "pos": {
+        "x": -0.549,
+        "y": 0.744,
+        "z": -0.074
+      },
+      "grey": 0.39,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "HavaFiltre",
+      "station": "ENG-07",
+      "parent": "",
+      "pos": {
+        "x": -0.549,
+        "y": 0.844,
+        "z": -0.074
+      },
+      "grey": 0.72,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "HavaKutuKapak",
+      "station": "ENG-07",
+      "parent": "",
+      "pos": {
+        "x": -0.549,
+        "y": 0.881,
+        "z": 0.102
+      },
+      "grey": 0.47,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "HavaKlips1",
+      "station": "ENG-07",
+      "parent": "",
+      "pos": {
+        "x": -0.649,
+        "y": 0.851,
+        "z": -0.244
+      },
+      "grey": 0.88,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "HavaKlips2",
+      "station": "ENG-07",
+      "parent": "",
+      "pos": {
+        "x": -0.44900000000000007,
+        "y": 0.851,
+        "z": -0.244
+      },
+      "grey": 0.88,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "HavaKlips3",
+      "station": "ENG-07",
+      "parent": "",
+      "pos": {
+        "x": -0.649,
+        "y": 0.851,
+        "z": 0.09600000000000002
+      },
+      "grey": 0.88,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "HavaKlips4",
+      "station": "ENG-07",
+      "parent": "",
+      "pos": {
+        "x": -0.44900000000000007,
+        "y": 0.851,
+        "z": 0.09600000000000002
+      },
+      "grey": 0.88,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "MafSensor",
+      "station": "ENG-07",
+      "parent": "",
+      "pos": {
+        "x": -0.55,
+        "y": 0.747,
+        "z": -0.339
+      },
+      "grey": 0.69,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "MafFis",
+      "station": "ENG-07",
+      "parent": "MafSensor",
+      "pos": {
+        "x": -0.55,
+        "y": 0.813,
+        "z": -0.339
+      },
+      "grey": 0.85,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "AkuGovde",
+      "station": "ENG-08",
+      "parent": "",
+      "pos": {
+        "x": -0.541,
+        "y": 0.742,
+        "z": 0.404
+      },
+      "grey": 0.43,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "KutupEksi",
+      "station": "ENG-08",
+      "parent": "",
+      "pos": {
+        "x": -0.653,
+        "y": 0.91,
+        "z": 0.345
+      },
+      "grey": 0.8,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "KutupArti",
+      "station": "ENG-08",
+      "parent": "",
+      "pos": {
+        "x": -0.42900000000000005,
+        "y": 0.91,
+        "z": 0.345
+      },
+      "grey": 0.8,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "Oksit",
+      "station": "ENG-08",
+      "parent": "",
+      "pos": {
+        "x": -0.653,
+        "y": 0.946,
+        "z": 0.36
+      },
+      "grey": 0.93,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "SigortaKutu",
+      "station": "ENG-08",
+      "parent": "",
+      "pos": {
+        "x": -0.54,
+        "y": 0.83,
+        "z": 0.193
+      },
+      "grey": 0.45,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "Sigorta1",
+      "station": "ENG-08",
+      "parent": "",
+      "pos": {
+        "x": -0.665,
+        "y": 0.864,
+        "z": 0.174
+      },
+      "grey": 0.77,
+      "hidden": false,
+      "tactile": true
+    },
+    {
+      "name": "Sigorta2",
+      "station": "ENG-08",
+      "parent": "",
+      "pos": {
+        "x": -0.615,
+        "y": 0.864,
+        "z": 0.174
+      },
+      "grey": 0.77,
+      "hidden": false,
+      "tactile": true
+    },
+    {
+      "name": "Sigorta3",
+      "station": "ENG-08",
+      "parent": "",
+      "pos": {
+        "x": -0.5650000000000001,
+        "y": 0.864,
+        "z": 0.174
+      },
+      "grey": 0.77,
+      "hidden": false,
+      "tactile": true
+    },
+    {
+      "name": "Sigorta4",
+      "station": "ENG-08",
+      "parent": "",
+      "pos": {
+        "x": -0.515,
+        "y": 0.864,
+        "z": 0.174
+      },
+      "grey": 0.77,
+      "hidden": false,
+      "tactile": true
+    },
+    {
+      "name": "Sigorta5",
+      "station": "ENG-08",
+      "parent": "",
+      "pos": {
+        "x": -0.465,
+        "y": 0.864,
+        "z": 0.174
+      },
+      "grey": 0.77,
+      "hidden": false,
+      "tactile": true
+    },
+    {
+      "name": "Sigorta6",
+      "station": "ENG-08",
+      "parent": "",
+      "pos": {
+        "x": -0.41500000000000004,
+        "y": 0.864,
+        "z": 0.174
+      },
+      "grey": 0.77,
+      "hidden": false,
+      "tactile": true
+    },
+    {
+      "name": "SigortaKapak",
+      "station": "ENG-08",
+      "parent": "",
+      "pos": {
+        "x": -0.54,
+        "y": 0.859,
+        "z": 0.24
+      },
+      "grey": 0.51,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "TurboGovde",
+      "station": "ENG-09",
+      "parent": "",
+      "pos": {
+        "x": -0.065,
+        "y": 0.687,
+        "z": -0.353
+      },
+      "grey": 0.55,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "TurboHortum",
+      "station": "ENG-09",
+      "parent": "",
+      "pos": {
+        "x": -0.263,
+        "y": 0.74,
+        "z": -0.42
+      },
+      "grey": 0.44,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "Kelepce1",
+      "station": "ENG-09",
+      "parent": "",
+      "pos": {
+        "x": -0.118,
+        "y": 0.832,
+        "z": -0.453
+      },
+      "grey": 0.84,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "Kelepce2",
+      "station": "ENG-09",
+      "parent": "",
+      "pos": {
+        "x": -0.317,
+        "y": 0.86,
+        "z": -0.488
+      },
+      "grey": 0.84,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "Yirtik",
+      "station": "ENG-09",
+      "parent": "",
+      "pos": {
+        "x": -0.23,
+        "y": 0.91,
+        "z": -0.488
+      },
+      "grey": 0.85,
+      "hidden": true,
+      "tactile": false
+    },
+    {
+      "name": "GenlesmeKap",
+      "station": "ENG-10",
+      "parent": "",
+      "pos": {
+        "x": 0.569,
+        "y": 0.858,
+        "z": 0.402
+      },
+      "grey": 0.59,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "AntifrizSivi",
+      "station": "ENG-10",
+      "parent": "GenlesmeKap",
+      "pos": {
+        "x": 0.569,
+        "y": 0.8,
+        "z": 0.402
+      },
+      "grey": 0.43,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "GenlesmeKapak",
+      "station": "ENG-10",
+      "parent": "",
+      "pos": {
+        "x": 0.569,
+        "y": 0.981,
+        "z": 0.402
+      },
+      "grey": 0.91,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "BasincSaat",
+      "station": "ENG-10",
+      "parent": "",
+      "pos": {
+        "x": 0.569,
+        "y": 0.922,
+        "z": 0.289
+      },
+      "grey": 0.52,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "BasincGosterge",
+      "station": "ENG-10",
+      "parent": "",
+      "pos": {
+        "x": 0.569,
+        "y": 0.954,
+        "z": 0.289
+      },
+      "grey": 0.84,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "Radyator",
+      "station": "ENG-11",
+      "parent": "",
+      "pos": {
+        "x": 0,
+        "y": 0.625,
+        "z": -0.677
+      },
+      "grey": 0.4,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "FanCerceve",
+      "station": "ENG-11",
+      "parent": "Radyator",
+      "pos": {
+        "x": 0.41600000858306885,
+        "y": 0.7329999804496765,
+        "z": -0.41999998688697815
+      },
+      "grey": 0.4,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "FanPervane",
+      "station": "ENG-11",
+      "parent": "FanCerceve",
+      "pos": {
+        "x": 0.41600000858306885,
+        "y": 0.7329999804496765,
+        "z": -0.41999998688697815
+      },
+      "grey": 0.64,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "Alternator",
+      "station": "ENG-11",
+      "parent": "",
+      "pos": {
+        "x": 0.517,
+        "y": 0.648,
+        "z": -0.064
+      },
+      "grey": 0.52,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "VKayis",
+      "station": "ENG-11",
+      "parent": "",
+      "pos": {
+        "x": 0.53,
+        "y": 0.809,
+        "z": 0
+      },
+      "grey": 0.37,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "Kasnak1",
+      "station": "ENG-11",
+      "parent": "",
+      "pos": {
+        "x": 0.421,
+        "y": 0.809,
+        "z": 0.04
+      },
+      "grey": 0.63,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "Kasnak2",
+      "station": "ENG-11",
+      "parent": "",
+      "pos": {
+        "x": 0.61,
+        "y": 0.809,
+        "z": -0.124
+      },
+      "grey": 0.63,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "Kasnak3",
+      "station": "ENG-11",
+      "parent": "",
+      "pos": {
+        "x": 0.637,
+        "y": 0.809,
+        "z": 0.144
+      },
+      "grey": 0.63,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "Tezgah",
+      "station": "TOOL-01",
+      "parent": "",
+      "pos": {
+        "x": 0,
+        "y": 1.044,
+        "z": -0.776
+      },
+      "grey": 0.28,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "Lokma",
+      "station": "TOOL-01",
+      "parent": "",
+      "pos": {
+        "x": -0.541,
+        "y": 1.073,
+        "z": -0.827
+      },
+      "grey": 0.83,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "Lokma8",
+      "station": "TOOL-01",
+      "parent": "",
+      "pos": {
+        "x": -0.446,
+        "y": 1.047,
+        "z": -0.672
+      },
+      "grey": 0.72,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "Lokma10",
+      "station": "TOOL-01",
+      "parent": "",
+      "pos": {
+        "x": -0.446,
+        "y": 1.047,
+        "z": -0.77
+      },
+      "grey": 0.72,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "Lokma27",
+      "station": "TOOL-01",
+      "parent": "",
+      "pos": {
+        "x": -0.446,
+        "y": 1.047,
+        "z": -0.8680000000000001
+      },
+      "grey": 0.72,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "Anahtar17",
+      "station": "TOOL-02",
+      "parent": "",
+      "pos": {
+        "x": -0.328,
+        "y": 1.058,
+        "z": -0.786
+      },
+      "grey": 0.87,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "Tornavida",
+      "station": "TOOL-02",
+      "parent": "",
+      "pos": {
+        "x": -0.213,
+        "y": 1.072,
+        "z": -0.838
+      },
+      "grey": 0.68,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "TelFirca",
+      "station": "TOOL-02",
+      "parent": "",
+      "pos": {
+        "x": -0.119,
+        "y": 1.061,
+        "z": -0.815
+      },
+      "grey": 0.83,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "Avometre",
+      "station": "TOOL-03",
+      "parent": "",
+      "pos": {
+        "x": 0.021,
+        "y": 1.071,
+        "z": -0.769
+      },
+      "grey": 0.73,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "Stetoskop",
+      "station": "TOOL-04",
+      "parent": "",
+      "pos": {
+        "x": 0.04,
+        "y": 1.045,
+        "z": -1.098
+      },
+      "grey": 0.73,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "StetoskopAskisi",
+      "station": "TOOL-04",
+      "parent": "",
+      "pos": {
+        "x": 0,
+        "y": 1.022,
+        "z": -1.04
+      },
+      "grey": 0.29,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "VakumPompa",
+      "station": "TOOL-05",
+      "parent": "",
+      "pos": {
+        "x": 0.25,
+        "y": 1.204,
+        "z": -0.713
+      },
+      "grey": 0.69,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "Huni",
+      "station": "TOOL-05",
+      "parent": "",
+      "pos": {
+        "x": 0.397,
+        "y": 1.11,
+        "z": -0.704
+      },
+      "grey": 0.89,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "SpreyKutu",
+      "station": "TOOL-06",
+      "parent": "",
+      "pos": {
+        "x": 0.528,
+        "y": 1.137,
+        "z": -0.805
+      },
+      "grey": 0.8,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "ObdTablet",
+      "station": "TOOL-06",
+      "parent": "",
+      "pos": {
+        "x": 0.926,
+        "y": 1.141,
+        "z": 0.069
+      },
+      "grey": 0.61,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "Mars",
+      "station": "TOOL-06",
+      "parent": "",
+      "pos": {
+        "x": 0.927,
+        "y": 1.179,
+        "z": 0.306
+      },
+      "grey": 0.88,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "YagTepsi",
+      "station": "PART-01",
+      "parent": "",
+      "pos": {
+        "x": 0.825,
+        "y": 1.061,
+        "z": -0.565
+      },
+      "grey": 0.31,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "Bidon1",
+      "station": "PART-01",
+      "parent": "",
+      "pos": {
+        "x": 0.859,
+        "y": 1.25,
+        "z": -0.738
+      },
+      "grey": 0.75,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "Bidon2",
+      "station": "PART-01",
+      "parent": "",
+      "pos": {
+        "x": 0.859,
+        "y": 1.25,
+        "z": -0.5660000000000001
+      },
+      "grey": 0.75,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "Bidon3",
+      "station": "PART-01",
+      "parent": "",
+      "pos": {
+        "x": 0.859,
+        "y": 1.25,
+        "z": -0.394
+      },
+      "grey": 0.75,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "ParcaTepsi",
+      "station": "PART-02",
+      "parent": "",
+      "pos": {
+        "x": -0.879,
+        "y": 1.069,
+        "z": -0.722
+      },
+      "grey": 0.29,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "YedekPul1",
+      "station": "PART-02",
+      "parent": "",
+      "pos": {
+        "x": -1.07,
+        "y": 1.08,
+        "z": -0.887
+      },
+      "grey": 0.8,
+      "hidden": false,
+      "tactile": true
+    },
+    {
+      "name": "YedekPul2",
+      "station": "PART-02",
+      "parent": "",
+      "pos": {
+        "x": -0.9940000000000001,
+        "y": 1.08,
+        "z": -0.887
+      },
+      "grey": 0.8,
+      "hidden": false,
+      "tactile": true
+    },
+    {
+      "name": "YedekPul3",
+      "station": "PART-02",
+      "parent": "",
+      "pos": {
+        "x": -0.918,
+        "y": 1.08,
+        "z": -0.887
+      },
+      "grey": 0.8,
+      "hidden": false,
+      "tactile": true
+    },
+    {
+      "name": "YedekConta",
+      "station": "PART-02",
+      "parent": "",
+      "pos": {
+        "x": -0.774,
+        "y": 1.08,
+        "z": -0.871
+      },
+      "grey": 0.84,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "YedekEgr",
+      "station": "PART-02",
+      "parent": "",
+      "pos": {
+        "x": -0.763,
+        "y": 1.074,
+        "z": -0.568
+      },
+      "grey": 0.66,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "YedekKartus1",
+      "station": "PART-03",
+      "parent": "",
+      "pos": {
+        "x": -1.062,
+        "y": 1.13,
+        "z": -0.578
+      },
+      "grey": 0.72,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "YedekOring1",
+      "station": "PART-03",
+      "parent": "YedekKartus1",
+      "pos": {
+        "x": -1.062,
+        "y": 1.157,
+        "z": -0.578
+      },
+      "grey": 0.91,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "YedekKartus2",
+      "station": "PART-03",
+      "parent": "",
+      "pos": {
+        "x": -0.934,
+        "y": 1.13,
+        "z": -0.578
+      },
+      "grey": 0.72,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "YedekOring2",
+      "station": "PART-03",
+      "parent": "YedekKartus2",
+      "pos": {
+        "x": -0.934,
+        "y": 1.157,
+        "z": -0.578
+      },
+      "grey": 0.91,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "YedekRaf",
+      "station": "PART-03",
+      "parent": "",
+      "pos": {
+        "x": -0.94,
+        "y": 1.139,
+        "z": 0.029
+      },
+      "grey": 0.31,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "YedekHava",
+      "station": "PART-03",
+      "parent": "",
+      "pos": {
+        "x": -0.94,
+        "y": 1.163,
+        "z": 0.075
+      },
+      "grey": 0.74,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "YedekKutu",
+      "station": "PART-04",
+      "parent": "",
+      "pos": {
+        "x": -1.024,
+        "y": 1.074,
+        "z": -0.749
+      },
+      "grey": 0.42,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "YedekBuji1",
+      "station": "PART-04",
+      "parent": "",
+      "pos": {
+        "x": -1.076,
+        "y": 1.126,
+        "z": -0.749
+      },
+      "grey": 0.81,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "YedekBuji2",
+      "station": "PART-04",
+      "parent": "",
+      "pos": {
+        "x": -1.024,
+        "y": 1.126,
+        "z": -0.749
+      },
+      "grey": 0.81,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "RevizyonluEnjektor",
+      "station": "PART-04",
+      "parent": "",
+      "pos": {
+        "x": -0.973,
+        "y": 1.118,
+        "z": -0.749
+      },
+      "grey": 0.68,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "SilikonDirsek",
+      "station": "PART-05",
+      "parent": "",
+      "pos": {
+        "x": -0.784,
+        "y": 1.119,
+        "z": -0.744
+      },
+      "grey": 0.66,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "YedekSigorta1",
+      "station": "PART-05",
+      "parent": "",
+      "pos": {
+        "x": -1.051,
+        "y": 1.174,
+        "z": -0.127
+      },
+      "grey": 0.84,
+      "hidden": false,
+      "tactile": true
+    },
+    {
+      "name": "YedekSigorta2",
+      "station": "PART-05",
+      "parent": "",
+      "pos": {
+        "x": -0.98,
+        "y": 1.174,
+        "z": -0.127
+      },
+      "grey": 0.84,
+      "hidden": false,
+      "tactile": true
+    },
+    {
+      "name": "YedekSigorta3",
+      "station": "PART-05",
+      "parent": "",
+      "pos": {
+        "x": -0.9089999999999999,
+        "y": 1.174,
+        "z": -0.127
+      },
+      "grey": 0.84,
+      "hidden": false,
+      "tactile": true
+    },
+    {
+      "name": "YedekSigorta4",
+      "station": "PART-05",
+      "parent": "",
+      "pos": {
+        "x": -0.838,
+        "y": 1.174,
+        "z": -0.127
+      },
+      "grey": 0.84,
+      "hidden": false,
+      "tactile": true
+    },
+    {
+      "name": "MotorUstKapakYazi",
+      "station": "ENG-01",
+      "parent": "MotorUstKapak",
+      "pos": {
+        "x": 0,
+        "y": 0.86,
+        "z": 0.06
+      },
+      "grey": 0.52,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "FiltreGovdeYazi",
+      "station": "ENG-06",
+      "parent": "FiltreGovde",
+      "pos": {
+        "x": 0.259,
+        "y": 0.76,
+        "z": -0.165
+      },
+      "grey": 0.52,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "FiltreKapakYazi",
+      "station": "ENG-06",
+      "parent": "FiltreKapak",
+      "pos": {
+        "x": 0.259,
+        "y": 0.824,
+        "z": -0.165
+      },
+      "grey": 0.52,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "AkuGovdeYazi",
+      "station": "ENG-08",
+      "parent": "AkuGovde",
+      "pos": {
+        "x": -0.541,
+        "y": 0.742,
+        "z": 0.404
+      },
+      "grey": 0.52,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "TurboGovdeYazi",
+      "station": "ENG-09",
+      "parent": "TurboGovde",
+      "pos": {
+        "x": -0.065,
+        "y": 0.687,
+        "z": -0.353
+      },
+      "grey": 0.52,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "GenlesmeKapakYazi",
+      "station": "ENG-10",
+      "parent": "GenlesmeKapak",
+      "pos": {
+        "x": 0.569,
+        "y": 0.981,
+        "z": 0.402
+      },
+      "grey": 0.52,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "Anahtar17Yazi",
+      "station": "TOOL-02",
+      "parent": "Anahtar17",
+      "pos": {
+        "x": -0.328,
+        "y": 1.058,
+        "z": -0.786
+      },
+      "grey": 0.52,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "AvometreYazi",
+      "station": "TOOL-03",
+      "parent": "Avometre",
+      "pos": {
+        "x": 0.021,
+        "y": 1.071,
+        "z": -0.769
+      },
+      "grey": 0.52,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "ObdTabletYazi",
+      "station": "TOOL-06",
+      "parent": "ObdTablet",
+      "pos": {
+        "x": 0.926,
+        "y": 1.141,
+        "z": 0.069
+      },
+      "grey": 0.52,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "MarsYazi",
+      "station": "TOOL-06",
+      "parent": "Mars",
+      "pos": {
+        "x": 0.927,
+        "y": 1.179,
+        "z": 0.306
+      },
+      "grey": 0.52,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "Bidon1Yazi",
+      "station": "PART-01",
+      "parent": "Bidon1",
+      "pos": {
+        "x": 0.859,
+        "y": 1.25,
+        "z": -0.738
+      },
+      "grey": 0.52,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "Bidon2Yazi",
+      "station": "PART-01",
+      "parent": "Bidon2",
+      "pos": {
+        "x": 0.859,
+        "y": 1.25,
+        "z": -0.5660000000000001
+      },
+      "grey": 0.52,
+      "hidden": false,
+      "tactile": false
+    },
+    {
+      "name": "Bidon3Yazi",
+      "station": "PART-01",
+      "parent": "Bidon3",
+      "pos": {
+        "x": 0.859,
+        "y": 1.25,
+        "z": -0.394
+      },
+      "grey": 0.52,
+      "hidden": false,
+      "tactile": false
+    }
+  ]
+}

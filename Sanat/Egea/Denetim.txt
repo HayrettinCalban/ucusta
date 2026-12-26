@@ -1,0 +1,6 @@
+Kaput kapalı. Araç toplam 640,404 üçgen (değiştiriciler, eğriler ve yazılar dahil).
+Kapalı boyutlar, aynalar dahil, X Y Z (m)  [2.156, 4.625, 1.539]
+1,06 × 1,00 × 0,49 m merkez hacmine giren parçalar  []
+Bölme sınırları içinde 735 ışın kontrolü geçti. Taban yüksekliği 0,242 m.
+60 kare tarandı. Ön cam, cam alt kaydı, ön cam fitili, silecekler ve A sütunları ile kaput arasında kesişme yok.
+Kaput açıklığı 68°. Kaput grubunda 20 hareketli parça. Dört ayrı tekerlek ekseni.
